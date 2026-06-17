@@ -85,6 +85,32 @@ Accessibility is built in the same spirit: WCAG AA, RTL scripts, Braille (`.brf`
 
 ---
 
+## Provenance & Portability
+
+A `.wia` is not just executable — it is **evidence you can verify and carry**. Two properties make it a portable record of what an agent did, not merely a script of what it might do.
+
+### Tamper-Evident Provenance
+
+Every runbook execution emits an append-only **audit chain** alongside the `.wia`:
+
+- Each step becomes an entry: `{ seq, ts, actor, action, stepId, inputsHash, outputHash, prevHash, entryHash }`.
+- `entryHash = SHA-256(seq · ts · actor · action · stepId · inputsHash · outputHash · prevHash)`, and each entry's `prevHash` links to the one before it — a hash chain. The genesis link binds a header hash over the retention policy and the deciding model, so those can't be altered either.
+- A built-in verifier recomputes the chain: if a single field of any entry — or the retention/model header — is changed, verification flips from **VERIFIED** to **TAMPERED**.
+
+This gives a verifiable answer to *"what exactly ran, in what order, and was the record altered?"* — the kind of automated, traceable logging that frameworks like the **EU AI Act (Article 12)** and **NIST AI RMF** ask of high-risk automation. A "compliance mode" retains the chain for a configurable minimum (e.g. 180 days). *Alignment with these frameworks is a design goal of the format, not a certification.*
+
+### Open-Format Portability
+
+A `.wia` is plain text in an open format — **free to export, yours to keep, valid after any contract ends**:
+
+- A portability bundle can carry the runbook, masked server profiles, and the audit chain in one file.
+- **Secrets never travel**: hosts, key paths and jump hosts are masked to placeholders; passwords and post-connect scripts are dropped entirely. On import, the operator re-confirms endpoints — *control, not auto-fill*.
+- Re-import on another instance reconstructs the runbook, so a root-cause session becomes something you can hand off and replay rather than only describe.
+
+This portability is built to align with the **EU Data Act**'s open-format, free, in-time data-egress principles.
+
+---
+
 ## Physical AI, ROS 2 & IoT
 
 `.wia` is built for **robot fleet operations** and **IoT device management**:
