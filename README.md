@@ -75,11 +75,11 @@ Execution log (audit trail) · HTML report export · SOC 2 / ISO 27001 / ISO 900
 
 ---
 
-## Written in Any of 254 Languages
+## Written in Any of 88 Languages
 
 A `.wia` is plain UTF-8 text. The author writes in their own language — the runtime executes identically regardless of the human language of the prose.
 
-This is not a claim; it is in the examples. For instance, [`examples/server-health.wia`](examples/server-health.wia) is authored in Korean (`title: WIA SOOM 서버 건강 점검`) and runs exactly like an English runbook. A field operator in any of **254 languages** can read, write, and run `.wia` in their mother tongue, and the **WIA SOOM** runtime UI is localized to all 254.
+This is not a claim; it is in the examples. For instance, [`examples/server-health.wia`](examples/server-health.wia) is authored in Korean (`title: WIA SOOM 서버 건강 점검`) and runs exactly like an English runbook. A field operator in any of **88 languages** can read, write, and run `.wia` in their mother tongue, and the **WIA SOOM** runtime UI is localized to all 254.
 
 Accessibility is built in the same spirit: WCAG AA, RTL scripts, Braille (`.brf` / `.brl`), and full keyboard navigation. The goal is one operational format that a court, an auditor, a robot, and a blind operator in their native language can all read.
 
@@ -184,7 +184,7 @@ libwia (Rust core library)
 1. **Markdown superset** — every `.md` is a valid `.wia`
 2. **Human-first** — readable without any tool
 3. **No auto-execution** — user must click Run (security)
-4. **Language-agnostic** — 254 human languages, any programming language
+4. **Language-agnostic** — 88 human languages, any programming language
 5. **Portable** — plain text, no vendor lock-in
 6. **Self-verifying** — built-in assertions
 7. **AI-native** — AI can read, execute, extend, and verify

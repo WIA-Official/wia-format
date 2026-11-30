@@ -73,11 +73,11 @@ Registro de ejecución (rastro de auditoría) · Exportación de informes HTML �
 
 ---
 
-## Escrito en cualquiera de 254 idiomas
+## Escrito en cualquiera de 88 idiomas
 
 Un `.wia` es texto UTF-8 plano. El autor escribe en su propio idioma —— el runtime ejecuta de forma idéntica sin importar el idioma humano de la prosa.
 
-Esto no es una afirmación; está en los ejemplos. Por ejemplo, [`examples/server-health.wia`](examples/server-health.wia) está escrito en coreano (`title: WIA SOOM 서버 건강 점검`) y se ejecuta exactamente igual que un runbook en inglés. Un operador de campo en cualquiera de **254 idiomas** puede leer, escribir y ejecutar `.wia` en su lengua materna, y la interfaz del runtime **WIA SOOM** está localizada a los 254.
+Esto no es una afirmación; está en los ejemplos. Por ejemplo, [`examples/server-health.wia`](examples/server-health.wia) está escrito en coreano (`title: WIA SOOM 서버 건강 점검`) y se ejecuta exactamente igual que un runbook en inglés. Un operador de campo en cualquiera de **88 idiomas** puede leer, escribir y ejecutar `.wia` en su lengua materna, y la interfaz del runtime **WIA SOOM** está localizada a los 254.
 
 La accesibilidad está integrada con el mismo espíritu: WCAG AA, escrituras RTL, Braille (`.brf` / `.brl`) y navegación completa por teclado. El objetivo es un único formato operativo que un tribunal, un auditor, un robot y un operador ciego en su idioma nativo puedan leer todos.
 
@@ -155,7 +155,7 @@ libwia (biblioteca central en Rust)
 1. **Superconjunto de Markdown** —— todo `.md` es un `.wia` válido
 2. **Humano primero** —— legible sin ninguna herramienta
 3. **Sin ejecución automática** —— el usuario debe pulsar Run (seguridad)
-4. **Independiente del idioma** —— 254 idiomas humanos, cualquier lenguaje de programación
+4. **Independiente del idioma** —— 88 idiomas humanos, cualquier lenguaje de programación
 5. **Portable** —— texto plano, sin dependencia de proveedor
 6. **Autoverificable** —— aserciones integradas
 7. **Nativo de IA** —— la IA puede leer, ejecutar, ampliar y verificar

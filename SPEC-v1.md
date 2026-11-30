@@ -46,7 +46,7 @@ The gap: **no format unifies documentation, execution, AI interaction, multimoda
 1. **Markdown superset** — Every `.md` file is a valid `.wia` file. Zero migration cost.
 2. **Human-first, machine-enhanced** — A `.wia` file MUST be readable and useful without any runtime. The runtime enhances, never gates.
 3. **Explicit execution only** — No block SHALL execute on document open. Execution requires deliberate user action (security by design).
-4. **Language-agnostic** — The format supports 254 human languages for content and any programming language for executable blocks.
+4. **Language-agnostic** — The format supports 88 human languages for content and any programming language for executable blocks.
 5. **Portable** — Plain UTF-8 text. No binary blobs, no vendor lock-in, no proprietary encoding.
 6. **Self-verifying** — Built-in assertion blocks produce PASS/FAIL evidence without external test frameworks.
 7. **AI-native** — AI models can read, execute, extend, and verify `.wia` documents as first-class participants.
@@ -739,9 +739,9 @@ When `lang` specifies a right-to-left language (e.g., `ar`, `he`, `fa`), the run
 - Keep code blocks LTR (code is always LTR).
 - Apply appropriate bidirectional text handling per the Unicode Bidirectional Algorithm.
 
-### 12.3 254 Language Baseline
+### 12.3 88 Language Baseline
 
-The reference runtime (WIA SOOM) supports 254 languages for UI and AI interaction. The `.wia` format itself is language-agnostic—document content, variable descriptions, and agent rules MAY be written in any language. A conforming runtime SHOULD support at minimum the languages defined by ISO 639-1.
+The reference runtime (WIA SOOM) supports 88 languages for UI and AI interaction. The `.wia` format itself is language-agnostic—document content, variable descriptions, and agent rules MAY be written in any language. A conforming runtime SHOULD support at minimum the languages defined by ISO 639-1.
 
 ---
 
@@ -779,7 +779,7 @@ WIA SOOM is the reference implementation of the `.wia` runtime. It provides:
 - Cross-platform support (Windows, macOS, Linux) via Electron.
 - Integrated SSH terminal, SFTP, and AI assistant (Soomy).
 - Execution log with compliance evidence export.
-- 254-language UI.
+- 88-language UI.
 
 Website: [https://wiasoom.com](https://wiasoom.com)
 
@@ -1083,7 +1083,7 @@ QUOTED_STRING   = '"' { PRINTABLE - '"' } '"' ;
 | VCS-friendly diff | Yes | No | Yes | Yes | Yes | Yes |
 | Language-agnostic | Yes | No (Python) | No (R/Python) | Yes | Yes | Yes |
 | No vendor lock-in | Yes | No (kernel) | No (Quarto CLI) | No (VS Code) | No (Emacs) | Yes |
-| i18n (254 languages) | Yes | No | No | No | No | No |
+| i18n (88 languages) | Yes | No | No | No | No | No |
 
 ---
 
